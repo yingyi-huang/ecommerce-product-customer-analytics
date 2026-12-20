@@ -95,6 +95,29 @@ recurring customer satisfaction themes:
 - Prioritize product features and service attributes
   that customers frequently discuss.
 
+## Selected Visualizations
+
+### Market Structure
+
+![Review Share by Category](visualizations/01_review_share_by_category.png)
+
+### Customer Satisfaction
+
+![Positive Review Rate](visualizations/02_positive_review_rate.png)
+
+### Retailer Performance
+
+![Retailer Comparison](visualizations/03_retailer_comparison.png)
+
+### Competitive Benchmarking
+
+![Tablet Brand Benchmarking](visualizations/04_tablet_brand_benchmark.png)
+
+### Statistical Analysis
+
+![Correlation Heatmap](visualizations/05_correlation_heatmap.png)
+
+
 ## Repository Structure
 
 | Directory | Contents |
