@@ -7,7 +7,7 @@
 
 > This project was originally completed in Chinese in 2020.
 > The English portfolio edition was prepared in 2026 with
-> AI-assisted translation, code documentation, and formatting.
+> AI-assisted translation, code documentation, formatting, and chart recreation.
 > The original research objectives, analytical methods,
 > and historical findings have been retained.
 
